@@ -1,0 +1,44 @@
+{
+  "schemaVersion": 1,
+  "id": "wintertide",
+  "version": "${version}",
+  "name": "Wintertide",
+  "description": "Client-side winter & New Year atmosphere mod: customizable snow, dynamic weather, festive music & playlists, winter color grading, themed UI/HUD, and seasonal effects.",
+  "authors": [
+    "Son_n_n"
+  ],
+  "contact": {
+    "homepage": "https://modrinth.com/mod/wintertide",
+    "sources": "https://github.com/Son-n-n/wintertide"
+  },
+  "license": "MIT",
+  "icon": "assets/wintertide/icon.png",
+  "environment": "client",
+  "entrypoints": {
+    "client": [
+      "dev.sonnn.wintertide.WintertideClient"
+    ],
+    "modmenu": [
+      "dev.sonnn.wintertide.compat.WintertideModMenu"
+    ]
+  },
+  "mixins": [
+    "wintertide.mixins.json"
+  ],
+  "depends": {
+    "fabricloader": ">=${loader_version}",
+    "minecraft": "~${minecraft_version}",
+    "java": ">=25",
+    "fabric-api": "*"
+  },
+  "suggests": {
+    "modmenu": "*"
+  },
+  "custom": {
+    "modmenu": {
+      "links": {
+        "modmenu.modrinth": "https://modrinth.com/mod/wintertide"
+      }
+    }
+  }
+}

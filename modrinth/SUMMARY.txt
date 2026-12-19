@@ -1,0 +1,1 @@
+Client-side winter & New Year atmosphere mod for Fabric: 3D snowfall, procedural aurora borealis, custom New Year lobby panorama, music & playlists, themed HUD/UI, and cozy seasonal effects. Compatible with Sodium, Iris & Voxy. (Partially AI-assisted.)

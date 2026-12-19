@@ -1,0 +1,22 @@
+{
+  "required": true,
+  "minVersion": "0.8",
+  "package": "dev.sonnn.wintertide.mixin",
+  "plugin": "dev.sonnn.wintertide.mixin.WintertideMixinPlugin",
+  "compatibilityLevel": "JAVA_25",
+  "client": [
+    "AbstractContainerScreenAccessor",
+    "BlockColorsMixin",
+    "CameraMixin",
+    "ClientLevelSnowMixin",
+    "GameRendererGlassMixin",
+    "GuiRendererPanoramaMixin",
+    "HudHotbarMixin",
+    "MusicManagerMixin",
+    "voxy.VoxyShaderLoaderMixin",
+    "voxy.VoxyShaderBindMixin"
+  ],
+  "injectors": {
+    "defaultRequire": 1
+  }
+}
