@@ -13,3 +13,6 @@ run/
 .DS_Store
 Thumbs.db
 *.log
+
+# Local Modrinth publishing drafts
+modrinth/

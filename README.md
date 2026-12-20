@@ -1,6 +1,6 @@
 <div align="center">
 
-<img src="modrinth/icon.png" width="128" alt="Wintertide Icon" />
+<img src="src/main/resources/assets/wintertide/icon.png" width="128" alt="Wintertide Icon" />
 
 # Wintertide
 
